@@ -101,3 +101,6 @@ gpui_renderer_wgpu = { workspace = true, optional = true }
 [target.'cfg(target_family = "wasm")'.dependencies]
 gpui_platform_web.workspace = true
 console_error_panic_hook.workspace = true
+
+[target.'cfg(target_os = "android")'.dependencies]
+gpui_platform_android = { path = "../gpui_platform_android" }
