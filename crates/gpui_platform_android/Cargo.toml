@@ -41,7 +41,7 @@ image.workspace = true
 jni = "0.21"
 libc.workspace = true
 log.workspace = true
-ndk = { version = "0.9", features = ["raw-window-handle"] }
+ndk = { version = "0.9", features = ["rwh_06"] }
 ndk-context = "0.1"
 parking_lot.workspace = true
 raw-window-handle = "0.6"
